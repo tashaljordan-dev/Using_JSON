@@ -12,6 +12,10 @@ const travelItinerary = {
       "location": "Paris",
       "arrivalDate": "2026-06-10",
       "departureDate": "2026-06-15",
+      "transportation": {
+        "mode": "flight",
+        "cost": 750
+      },
       "activities": [
         {
           "title": "Visit the Eiffel Tower",
@@ -27,6 +31,10 @@ const travelItinerary = {
       "location": "Rome",
       "arrivalDate": "2026-06-16",
       "departureDate": "2026-06-21",
+      "transportation": {
+        "mode": "train",
+        "cost": 120
+      },
       "activities": [
         {
           "title": "Colosseum Tour",
@@ -35,6 +43,25 @@ const travelItinerary = {
         {
           "title": "Vatican City Visit",
           "time": "1:00 PM"
+        }
+      ]
+    },
+    {
+      "location": "London",
+      "arrivalDate": "2026-06-21",
+      "departureDate": "2026-06-26",
+      "transportation" : {
+        "mode": "ferry",
+        "cost": 50
+      },
+      "activities": [
+        {
+          "title": "Ride the London Eye",
+          "time": "11:00 AM"
+        },
+        {
+          "title": "Double Decker Bus Tour",
+          "time": "2:30 PM"
         }
       ]
     }
